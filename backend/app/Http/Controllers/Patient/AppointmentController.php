@@ -57,7 +57,11 @@ class AppointmentController extends Controller
             ->orderBy('created_at', 'desc')
             ->paginate(10, ['*'], 'cancelled');
 
-        return view('patient.appointments.index', compact('upcoming', 'past', 'cancelled'));
+        $upcomingAppointments = $upcoming;
+        $pastAppointments = $past;
+        $cancelledAppointments = $cancelled;
+
+        return view('patient.appointments.index', compact('upcomingAppointments', 'pastAppointments', 'cancelledAppointments'));
     }
 
     /**

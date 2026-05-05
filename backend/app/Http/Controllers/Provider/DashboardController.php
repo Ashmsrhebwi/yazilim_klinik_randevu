@@ -19,7 +19,13 @@ class DashboardController extends Controller
      */
     public function index(): View
     {
-        $providerId = Auth::user()->provider->id;
+        $provider = Auth::user()->provider;
+
+        if (! $provider) {
+            abort(403, 'Unauthorized action.');
+        }
+
+        $providerId = $provider->id;
         
         $stats = $this->appointmentService->getProviderStatistics($providerId);
         $todayAppointments = $this->appointmentService->getTodayAppointments($providerId);

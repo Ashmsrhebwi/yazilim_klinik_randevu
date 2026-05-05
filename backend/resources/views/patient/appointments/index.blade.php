@@ -31,7 +31,7 @@
             <!-- Upcoming Tab -->
             <template x-if="activeTab === 'upcoming'">
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 animate-in fade-in slide-in-from-bottom-4 duration-500">
-                    @forelse($upcomingAppointments as $app)
+                    @forelse($upcomingAppointments ?? [] as $app)
                         @include('patient.appointments._card', ['appointment' => $app])
                     @empty
                         <div class="col-span-full">
@@ -48,7 +48,7 @@
             <!-- Past Tab -->
             <template x-if="activeTab === 'past'">
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 animate-in fade-in slide-in-from-bottom-4 duration-500">
-                    @forelse($pastAppointments as $app)
+                    @forelse($pastAppointments ?? [] as $app)
                         @include('patient.appointments._card', ['appointment' => $app])
                     @empty
                         <div class="col-span-full">
@@ -61,7 +61,7 @@
             <!-- Cancelled Tab -->
             <template x-if="activeTab === 'cancelled'">
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 animate-in fade-in slide-in-from-bottom-4 duration-500">
-                    @forelse($cancelledAppointments as $app)
+                    @forelse($cancelledAppointments ?? [] as $app)
                         @include('patient.appointments._card', ['appointment' => $app])
                     @empty
                         <div class="col-span-full">

@@ -13,8 +13,15 @@ class ProviderMiddleware
      */
     public function handle(Request $request, Closure $next): Response
     {
-        if ($request->user() && $request->user()->role === 'provider') {
-            return $next($request);
+        if ($request->user()) {
+            \Log::debug('ProviderMiddleware role check', [
+                'user_id' => $request->user()->id,
+                'role' => $request->user()->role,
+            ]);
+
+            if ($request->user()->role === 'provider') {
+                return $next($request);
+            }
         }
 
         abort(403, 'Unauthorized action.');
