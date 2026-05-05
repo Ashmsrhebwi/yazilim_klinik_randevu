@@ -1,0 +1,45 @@
+/* Mobile First Enhancements */
+@media (max-width: 640px) {
+    /* Touch Target Optimization */
+    button, a, input, select, textarea {
+        min-height: 44px;
+    }
+
+    /* Form Stacking */
+    .grid-cols-2 {
+        grid-template-columns: repeat(1, minmax(0, 1fr)) !important;
+    }
+
+    /* Modal/Backdrop Smoothness */
+    .backdrop-blur-sm {
+        backdrop-filter: blur(8px);
+    }
+
+    /* Card Shadow reduction on mobile for performance */
+    .shadow-2xl {
+        box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+    }
+
+    /* Table to Card utility classes */
+    .mobile-table-card {
+        @apply block w-full bg-white rounded-2xl p-4 mb-4 border border-slate-100 shadow-sm;
+    }
+}
+
+/* Custom Scrollbar for desktop, hidden on mobile for cleaner look */
+@media (min-width: 1024px) {
+    ::-webkit-scrollbar {
+        width: 6px;
+        height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+        background: transparent;
+    }
+    ::-webkit-scrollbar-thumb {
+        background: #e2e8f0;
+        border-radius: 10px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+        background: #cbd5e1;
+    }
+}

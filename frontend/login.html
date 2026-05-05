@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign in - ClinicPro</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="assets/js/api.js"></script>
+    <script src="assets/js/auth.js"></script>
+</head>
+<body>
+
+<div class="split-layout">
+    <!-- Left Marketing Panel -->
+    <div class="split-left">
+        <div class="marketing-container">
+            <div class="auth-logo">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="24" height="24" rx="6" fill="#e2e8f0"/>
+                    <path d="M12 7V17M7 12H17" stroke="#3b82f6" stroke-width="3" stroke-linecap="round"/>
+                </svg>
+            </div>
+            <h1 class="marketing-title">ClinicPro</h1>
+            <h2 class="marketing-subtitle">Online Clinic Appointment System</h2>
+            <p class="marketing-desc">Book and manage clinic appointments easily and securely.</p>
+            
+            <div class="feature-list">
+                <div class="feature-item">
+                    <svg class="feature-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                    Easy Appointment Booking
+                </div>
+                <div class="feature-item">
+                    <svg class="feature-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                    Real-time Available Slots
+                </div>
+                <div class="feature-item">
+                    <svg class="feature-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                    No Double Booking
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Right Auth Panel -->
+    <div class="split-right">
+        <div class="auth-card-inner">
+            
+            <div class="mobile-marketing">
+                <div class="auth-logo">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="24" height="24" rx="6" fill="#e2e8f0"/>
+                        <path d="M12 7V17M7 12H17" stroke="#3b82f6" stroke-width="3" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                <h1 class="marketing-title" style="font-size: 1.75rem;">ClinicPro</h1>
+            </div>
+
+            <div class="auth-header">
+                <div class="auth-title">Welcome back</div>
+                <div class="auth-subtitle">Sign in to your account.</div>
+            </div>
+
+            <div id="loginMessage" class="message"></div>
+
+            <form id="loginForm">
+                <div class="auth-input-group">
+                    <label class="auth-label" for="email">Email Address</label>
+                    <input type="email" id="email" class="auth-input" required placeholder="name@example.com">
+                </div>
+
+                <div class="auth-input-group">
+                    <label class="auth-label" for="password">Password</label>
+                    <input type="password" id="password" class="auth-input" required placeholder="••••••••">
+                </div>
+
+                <div class="auth-input-group" style="display: flex; align-items: center; gap: 0.5rem; margin-top: -0.5rem; margin-bottom: 1.5rem;">
+                    <input type="checkbox" id="remember" style="width: 1.25rem; height: 1.25rem; border-radius: 4px; border: 1px solid #cbd5e1;">
+                    <label for="remember" style="font-size: 0.9rem; font-weight: 500; color: #475569; cursor: pointer;">Keep me signed in</label>
+                </div>
+
+                <button type="submit" class="auth-btn">Sign In</button>
+            </form>
+
+            <div class="auth-footer">
+                Don't have an account? <a href="register.html">Create an account.</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Appointments - Clinic Appointment System</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="assets/js/api.js"></script>
+    <script src="assets/js/auth.js"></script>
+    <script src="assets/js/appointments.js"></script>
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html" style="text-decoration: none; font-weight: 800; font-size: 1.25rem; color: var(--primary);">🏥 ClinicSystem</a>
+        <div class="nav-links user-links">
+            <span id="userNameDisplay" style="margin-right: 1rem; font-weight: bold;"></span>
+            <a href="index.html">Home</a>
+            <a href="create-appointment.html">Book Appointment</a>
+            <a href="appointments.html" style="color: var(--primary);">My Appointments</a>
+            <button id="logoutBtn" class="btn btn-danger" style="margin-left: 1rem;">Logout</button>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="card">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem;">
+                <h2>My Appointments</h2>
+                <a href="create-appointment.html" class="btn">Book New</a>
+            </div>
+            
+            <div id="appointmentsList">
+                <!-- Appointments will be loaded here dynamically -->
+            </div>
+        </div>
+    </div>
+</body>
+</html>

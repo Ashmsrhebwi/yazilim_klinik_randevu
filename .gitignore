@@ -1,0 +1,8 @@
+backend/vendor/
+backend/node_modules/
+backend/.env
+backend/storage/logs/*
+backend/bootstrap/cache/*
+frontend/.DS_Store
+.git/
+*.log

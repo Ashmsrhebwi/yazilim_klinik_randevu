@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Appointment - Clinic Appointment System</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="assets/js/api.js"></script>
+    <script src="assets/js/auth.js"></script>
+    <script src="assets/js/appointments.js"></script>
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html" style="text-decoration: none; font-weight: 800; font-size: 1.25rem; color: var(--primary);">🏥 ClinicSystem</a>
+        <div class="nav-links user-links">
+            <span id="userNameDisplay" style="margin-right: 1rem; font-weight: bold;"></span>
+            <a href="index.html">Home</a>
+            <a href="create-appointment.html" style="color: var(--primary);">Book Appointment</a>
+            <a href="appointments.html">My Appointments</a>
+            <button id="logoutBtn" class="btn btn-danger" style="margin-left: 1rem;">Logout</button>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="card">
+            <h2 style="margin-bottom: 1.5rem;">Book a New Appointment</h2>
+            <p style="color: var(--text-muted); margin-bottom: 2rem;">Select an available time slot below to schedule your appointment.</p>
+            
+            <div id="bookingMessage" class="message"></div>
+            
+            <form id="bookingForm">
+                <div id="slotsContainer" class="grid" style="margin-bottom: 2rem;">
+                    <!-- Slots will be loaded here dynamically -->
+                </div>
+                
+                <hr style="border: none; border-top: 1px solid var(--border); margin-bottom: 2rem;">
+                
+                <div style="text-align: right;">
+                    <a href="index.html" class="btn" style="background: white; color: var(--text); border: 1px solid var(--border); margin-right: 1rem;">Cancel</a>
+                    <button type="submit" class="btn">Confirm Booking</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
